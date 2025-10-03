@@ -10,8 +10,10 @@ This project runs code-server (VS Code in the browser) with all its features, in
 
 - **Version**: code-server 4.104.2
 - **Port**: 5000 (bound to 0.0.0.0)
-- **Authentication**: Password-based (uses SESSION_SECRET environment variable)
+- **Authentication**: Password-based (uses SESSION_SECRET environment variable - password is "Admin123")
 - **Installation**: Standalone binary in `~/.local/lib/code-server-4.104.2`
+- **Extensions Marketplace**: Open-VSX Registry (https://open-vsx.org)
+- **Telemetry**: Disabled
 
 ## Key Features Implemented
 
@@ -34,7 +36,7 @@ This project runs code-server (VS Code in the browser) with all its features, in
 
 ## Workflow
 
-The workflow runs: `PATH="$HOME/.local/bin:$PATH" code-server --config ~/.config/code-server/config.yaml`
+The workflow runs: `PATH="$HOME/.local/bin:$PATH" PASSWORD="$SESSION_SECRET" code-server --config ~/.config/code-server/config.yaml`
 
 ## Access
 
